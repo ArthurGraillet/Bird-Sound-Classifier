@@ -1,4 +1,4 @@
-# Bird Sound Recognizer (PROJ0021 — Deep Learning)
+# Bird Sound Classifier (PROJ0021 — Deep Learning)
 
 A PyTorch-based bioacoustics project for classifying **49 European bird species** from their vocalizations using spectrogram representations and convolutional neural networks. Built for the **PROJ0021 Deep Learning** course at the University of Liège.
 
